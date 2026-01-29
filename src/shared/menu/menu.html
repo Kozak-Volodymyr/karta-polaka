@@ -1,0 +1,27 @@
+
+@if(this.menuShow){
+<div class="fixed w-screen h-[70px] bg-white shadow border-b-gray-300 border-b transition-all duration-500 ease-in-out z-10"
+[class.-translate-y-full]="!menuShow" >
+  
+  <!-- logo + name -->
+  <div class="flex h-full justify-between">
+    <div class="flex flex-row h-full items-center gap-3 ml-5">
+      <img src="/godlo-polskie-logo.png" class="w-[60px] h-[60px]">
+      <p class="text-xl font-semibold hover:underline  hover:text-[rgb(220,20,60)]"><a [routerLink]="['/karta-polaka']">Karta Polaka</a></p>
+    </div>
+
+    <!-- search -->
+    <div class="flex h-full">
+        <app-search></app-search>
+    </div>
+  </div>
+
+  </div>
+}
+@else {
+  <div class="flex fixed w-screen justify-center">
+    <div class="flex justify-center w-[50px] h-[25px]" (mouseenter)="toggleMenu()">
+    <i class="fa-solid fa-sort-down text-2xl text-gray-400"></i>
+    </div>
+  </div>
+}

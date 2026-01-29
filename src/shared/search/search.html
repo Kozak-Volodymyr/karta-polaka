@@ -1,0 +1,15 @@
+<div class="flex flex-row items-center h-full mr-[60px]">
+    
+    @if(isSearchOpen){
+    <input id="search" type="text" placeholder="Szukaj Info"
+    class="w-[200px] h-[34px] border-[1px] rounded-l-md border-r-0 outline-0">
+    <div class="flex w-[40px] h-[34px] bg-[rgb(220,20,60)] justify-center items-center rounded-r-md">
+    <i class="fa-solid fa-magnifying-glass text-2xl text-white"></i>
+    </div>
+}
+@else {
+<div class="group flex justify-center items-center w-[40px] h-[40px] rounded-full hover:bg-[rgb(220,20,60)] transition-all duration-200 cursor-pointer" (click)="openSearch()" >
+        <i class="fa-solid fa-magnifying-glass text-2xl text-black group-hover:text-white transition-all duration-200 tr"></i>
+    </div>
+}
+</div>

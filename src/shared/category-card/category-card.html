@@ -1,0 +1,14 @@
+<div class="content flex flex-col gap-4 ">
+    <p class="text-center">{{category.name}}</p>
+    <!-- @for(image in images; track image.id){
+        <img src=[image]/>
+    } -->
+    <div class="description transition ease-in-out wrap-break-word" [class.translate-x-50]="openSidebar$ | async">
+        {{category.description}}
+    </div> 
+    @if(safeURL){
+        <div class="flex justify-center items-center h-full">
+        <iframe class="aspect-video w-[500px]" [src]="safeURL" allowfullscreen frameborder="0"></iframe>
+        </div>
+    }
+</div> 

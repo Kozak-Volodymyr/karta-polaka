@@ -1,0 +1,19 @@
+<div class="fixed h-screen w-60 z-9">
+@if(this.openMenu){
+<div class="flex h-full w-full shadow bg-white border-r border-r-gray-300" (mouseleave)="toggleSidebar(false)">
+ <div class="flex w-full shadow justify-center mt-3 text-xl font-semibold">
+    Menu
+ </div>
+ <div class="content">
+    
+ </div>
+</div>
+} @else {
+    <div class="flex items-center h-full">
+        <div id="icon" (mouseenter)="toggleSidebar(true)">
+    <i class="fa-solid fa-sort-up text-2xl text-gray-400 transform rotate-90"></i>
+        </div>
+    </div>
+}
+</div>
+

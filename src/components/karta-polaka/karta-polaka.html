@@ -1,0 +1,9 @@
+<div id="karta-polaka" class="mt-10 z-20 pl-15" [class.translate-y-16]="openMenu">
+    <p class="w-full flex justify-center align-middle text-xl">Karta Polaka – wszystko, co musisz wiedzieć</p>
+    <div class="content">
+        @for (category of categories; track category.id) {
+            <app-category-card [category]="category">  
+            </app-category-card>
+        }
+    </div>
+</div>
